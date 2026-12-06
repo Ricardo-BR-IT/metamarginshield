@@ -1,0 +1,28 @@
+{
+  "slug": "metamarginshield",
+  "name": "MetaMarginShield",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Ad ROI & Margin Protection",
+  "pitch_summary": "MetaMarginShield syncs Facebook Ads spend, Instagram Shopping revenue, and WhatsApp checkout data in real‑time, calculates true net margin per campaign and auto‑pauses under‑performing ads, delivering an average 23% lift in ROAS and safeguarding up to $250k of annual profit for a typical $1M ad‑spend client.",
+  "price_display": "$129/mo",
+  "actions": [
+    "ingest_ad_metrics",
+    "reconcile_sales_data",
+    "evaluate_margin_and_adjust_bids"
+  ],
+  "sample_payload": {
+    "ad_account_id": "act_1234567890",
+    "start_date": "2024-01-01",
+    "end_date": "2024-01-31",
+    "currency": "USD",
+    "margin_threshold_percent": 15,
+    "include_whatsapp_sales": true
+  },
+  "scopes": [
+    "ads_read",
+    "ads_management",
+    "pages_messaging",
+    "instagram_basic"
+  ],
+  "payment_url": "https://buy.stripe.com/14A8wRdAt4pYe8A7k79N13H"
+}
